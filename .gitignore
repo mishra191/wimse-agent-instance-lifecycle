@@ -1,0 +1,7 @@
+.venv
+.venv/
+.refcache/
+*.raw.xml
+draft-*-[0-9][0-9].xml
+draft-*-[0-9][0-9].txt
+draft-*-[0-9][0-9].html
